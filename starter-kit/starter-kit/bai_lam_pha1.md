@@ -3,7 +3,7 @@
 - **Mã đề:** 08
 - **Họ tên: Vũ Nhất Thống**
 - **Lớp: CNTT4**
-- **Link repository:https://github.com/vunhatthong10122007-rgb/HN-K25-CNTT4_CTDL-GT_H01 **
+- **Link repository:https://github.com/vunhatthong10122007-rgb/CNTT4_CSDL-GT_H01 **
 - **Hệ điều hành (Windows/macOS): Windowns **
 - **Phiên bản Python (gõ `python --version`):Python 3.12.10**
 
